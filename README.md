@@ -1,5 +1,7 @@
 # SMT 50x50 reflow test
 
+*2025-11-15 - 2025-11-26*
+
 ESP32-C6 50x50 board made to test smd reflow techniques with various components packages (QFN, HTSOP, WSON, USBC, SOT, SOIC, 0201)
 
 ## IC List
